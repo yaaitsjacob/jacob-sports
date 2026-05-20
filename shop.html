@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Jacob Sports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo-wrap">
+    <svg class="logo-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="44" height="44" rx="6" fill="#c9a84c"/>
+      <text x="22" y="30" text-anchor="middle" font-family="'Bebas Neue', sans-serif" font-size="22" fill="#0a1628" letter-spacing="1">J</text>
+      <path d="M8 36 Q22 40 36 36" stroke="#0a1628" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <span class="logo-text">JACOB</span>
+      <span class="logo-sub">Sports Equipment</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="cart.html">Cart</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="cart.html">
+      <button class="cart-btn">
+        🛒 Cart <span class="cart-count">0</span>
+      </button>
+    </a>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <h1>ALL PRODUCTS</h1>
+  <p>Everything you need to train harder and perform better.</p>
+</div>
+
+<!-- SHOP LAYOUT -->
+<div class="shop-layout">
+
+  <!-- FILTER PANEL -->
+  <aside class="filter-panel">
+    <div class="filter-title">FILTERS</div>
+
+    <div class="filter-group">
+      <h4>Category</h4>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Football"> Football</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Gym & Fitness"> Gym & Fitness</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Racket Sports"> Racket Sports</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Basketball"> Basketball</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Swimming"> Swimming</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Cycling"> Cycling</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Footwear"> Footwear</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Apparel"> Apparel</label>
+      <label class="filter-option"><input type="checkbox" class="cat-filter" value="Accessories"> Accessories</label>
+    </div>
+
+    <div class="filter-group">
+      <h4>Max Price</h4>
+      <input type="range" id="price-range" class="price-range" min="20" max="300" value="300" step="5" />
+      <div class="price-display" id="price-display">Up to $300</div>
+    </div>
+
+    <div class="filter-group">
+      <h4>Sort By</h4>
+      <select id="sort-select" class="sort-select">
+        <option value="default">Default</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="name">Name: A–Z</option>
+      </select>
+    </div>
+  </aside>
+
+  <!-- PRODUCTS -->
+  <div>
+    <div class="shop-header">
+      <h2 style="font-family: var(--font-display); letter-spacing:2px; font-size:1.5rem;">ALL GEAR</h2>
+      <span class="results-count" id="results-count">12 products</span>
+    </div>
+    <div class="products-grid" id="shop-grid"></div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">JACOB SPORTS</div>
+  <p>Premium sports equipment for every athlete &nbsp;|&nbsp; &copy; 2026 Jacob Sports. All rights reserved.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jacob Sports — Premium Sports Equipment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo-wrap">
+    <svg class="logo-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="44" height="44" rx="6" fill="#c9a84c"/>
+      <text x="22" y="30" text-anchor="middle" font-family="'Bebas Neue', sans-serif" font-size="22" fill="#0a1628" letter-spacing="1">J</text>
+      <path d="M8 36 Q22 40 36 36" stroke="#0a1628" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <span class="logo-text">JACOB</span>
+      <span class="logo-sub">Sports Equipment</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="cart.html">Cart</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="cart.html">
+      <button class="cart-btn">
+        🛒 Cart <span class="cart-count">0</span>
+      </button>
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">Premium Sports Equipment</div>
+  <h1>TRAIN LIKE<br><span>A CHAMPION</span></h1>
+  <p>Gear built for athletes who refuse to settle. Quality you can feel from the first rep to the last.</p>
+  <div class="hero-btns">
+    <a href="shop.html" class="btn-primary">Shop Now</a>
+    <a href="#categories" class="btn-outline">Browse Categories</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="stat-num">500+</div>
+    <div class="stat-label">Products</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">12K+</div>
+    <div class="stat-label">Happy Athletes</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">Free</div>
+    <div class="stat-label">Shipping Over KSh 100</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">30-Day</div>
+    <div class="stat-label">Easy Returns</div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<div id="categories">
+  <div class="section">
+    <div class="section-header">
+      <h2>SHOP BY CATEGORY</h2>
+      <div class="gold-line"></div>
+      <p>Everything you need, organized for every sport.</p>
+    </div>
+    <div class="categories-grid">
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">⚽</div>
+        <div class="cat-name">Football</div>
+        <div class="cat-count">14 items</div>
+      </a>
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">🏋️</div>
+        <div class="cat-name">Gym & Fitness</div>
+        <div class="cat-count">28 items</div>
+      </a>
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">🎾</div>
+        <div class="cat-name">Racket Sports</div>
+        <div class="cat-count">18 items</div>
+      </a>
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">🏀</div>
+        <div class="cat-name">Basketball</div>
+        <div class="cat-count">11 items</div>
+      </a>
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">🏊</div>
+        <div class="cat-name">Swimming</div>
+        <div class="cat-count">22 items</div>
+      </a>
+      <a href="shop.html" class="cat-card">
+        <div class="cat-icon">🚴</div>
+        <div class="cat-name">Cycling</div>
+        <div class="cat-count">16 items</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<div style="background: var(--white); padding: 1px 0;">
+  <div class="section">
+    <div class="section-header">
+      <h2>FEATURED PRODUCTS</h2>
+      <div class="gold-line"></div>
+      <p>Handpicked gear our athletes love most.</p>
+    </div>
+    <div class="products-grid" id="featured-grid"></div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="shop.html" class="btn-primary">View All Products</a>
+    </div>
+  </div>
+</div>
+
+<!-- PROMO BANNER -->
+<div style="background: var(--navy); padding: 4rem 2rem; text-align: center;">
+  <p style="color: var(--gold); font-size:0.8rem; letter-spacing:3px; text-transform:uppercase; margin-bottom:0.8rem;">Limited Time Offer</p>
+  <h2 style="font-family: var(--font-display); font-size: 2.5rem; color: white; letter-spacing:3px; margin-bottom:1rem;">FREE SHIPPING ON ORDERS OVER KSh 100</h2>
+  <p style="color: rgba(255,255,255,0.6); margin-bottom:2rem;">Use code <strong style="color:var(--gold)">JACOB100</strong> at checkout</p>
+  <a href="shop.html" class="btn-primary">Shop the Sale</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">JACOB SPORTS</div>
+  <p>Premium sports equipment for every athlete &nbsp;|&nbsp; &copy; 2026 Jacob Sports. All rights reserved.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart — Jacob Sports</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html" class="logo-wrap">
+    <svg class="logo-svg" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="44" height="44" rx="6" fill="#c9a84c"/>
+      <text x="22" y="30" text-anchor="middle" font-family="'Bebas Neue', sans-serif" font-size="22" fill="#0a1628" letter-spacing="1">J</text>
+      <path d="M8 36 Q22 40 36 36" stroke="#0a1628" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <span class="logo-text">JACOB</span>
+      <span class="logo-sub">Sports Equipment</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="cart.html">Cart</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <a href="cart.html">
+      <button class="cart-btn">
+        🛒 Cart <span class="cart-count">0</span>
+      </button>
+    </a>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <h1>YOUR CART</h1>
+  <p>Review your items and proceed to checkout.</p>
+</div>
+
+<!-- CART LAYOUT -->
+<div class="cart-layout">
+
+  <!-- CART ITEMS -->
+  <div>
+    <h2 style="font-family:var(--font-display); letter-spacing:2px; font-size:1.4rem; margin-bottom:1.5rem;">ORDER ITEMS</h2>
+    <div id="cart-items"></div>
+    <a href="shop.html" style="display:inline-block; margin-top:1.5rem; color:var(--gold); font-weight:600; font-size:0.9rem;">← Continue Shopping</a>
+  </div>
+
+  <!-- ORDER SUMMARY -->
+  <div id="cart-summary-block">
+    <div class="cart-summary">
+      <div class="summary-title">ORDER SUMMARY</div>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="subtotal">$0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="shipping">$9.99</span>
+      </div>
+      <div class="summary-row">
+        <span>Tax (est.)</span>
+        <span>—</span>
+      </div>
+      <div class="summary-row total">
+        <span>Total</span>
+        <span id="total">$0.00</span>
+      </div>
+
+      <div style="background:var(--off-white); border-radius:var(--radius); padding:10px 14px; margin-top:1rem; font-size:0.8rem; color:var(--gray);">
+        🚚 Free shipping on orders over <strong style="color:var(--navy)">KSh 100</strong>
+      </div>
+
+      <div style="margin-top:1rem;">
+        <input type="text" placeholder="Promo code" style="width:100%; padding:10px 14px; border:1px solid var(--light-gray); border-radius:var(--radius); font-family:var(--font-body); font-size:0.9rem; margin-bottom:8px;" />
+        <button style="width:100%; padding:10px; background:transparent; border:1px solid var(--navy); border-radius:var(--radius); font-weight:600; cursor:pointer; font-size:0.85rem; transition:all 0.2s;" onmouseover="this.style.background='var(--navy)'; this.style.color='var(--gold)'" onmouseout="this.style.background='transparent'; this.style.color='inherit'">Apply Code</button>
+      </div>
+
+      <button class="checkout-btn" onclick="checkout()">Proceed to Checkout →</button>
+
+      <div style="display:flex; justify-content:center; gap:1rem; margin-top:1rem; opacity:0.5; font-size:1.2rem;">
+        💳 🔒 ✅
+      </div>
+      <p style="text-align:center; font-size:0.7rem; color:var(--gray); margin-top:0.5rem;">Secure checkout. SSL encrypted.</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">JACOB SPORTS</div>
+  <p>Premium sports equipment for every athlete &nbsp;|&nbsp; &copy; 2026 Jacob Sports. All rights reserved.</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
