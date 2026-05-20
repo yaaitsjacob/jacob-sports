@@ -1,18 +1,18 @@
 // ── JACOB SPORTS — script.js ──
 
 const PRODUCTS = [
-  { id: 1,  name: 'Pro Elite Running Shoes',       cat: 'Footwear',   price: 129,  oldPrice: 159,  emoji: '👟', badge: 'Best Seller', desc: 'Lightweight carbon-plate running shoes built for speed and endurance.' },
-  { id: 2,  name: 'Jacob Training Gloves',         cat: 'Accessories',price: 45,   oldPrice: null, emoji: '🥊', badge: 'New',         desc: 'Premium leather gloves with wrist support for heavy bag and pad work.' },
-  { id: 3,  name: 'Carbon Fibre Badminton Racket', cat: 'Racket Sports',price: 89, oldPrice: 110,  emoji: '🏸', badge: 'Sale',        desc: 'Tournament-grade racket with isometric head for a larger sweet spot.' },
-  { id: 4,  name: 'All-Sport Water Bottle 1L',     cat: 'Accessories', price: 28,  oldPrice: null, emoji: '💧', badge: null,          desc: 'Insulated stainless steel bottle — keeps drinks cold for 24 hours.' },
-  { id: 5,  name: 'Match Football – Size 5',       cat: 'Football',   price: 55,   oldPrice: null, emoji: '⚽', badge: null,          desc: 'FIFA-quality match ball with butyl bladder for consistent bounce.' },
-  { id: 6,  name: 'Weightlifting Barbell 20kg',    cat: 'Gym & Fitness',price: 210, oldPrice: 260, emoji: '🏋️', badge: 'Sale',       desc: 'Olympic-specification straight bar with knurled grip zones.' },
-  { id: 7,  name: 'Pro Swim Goggles',              cat: 'Swimming',   price: 38,   oldPrice: null, emoji: '🥽', badge: 'New',         desc: 'Anti-fog UV-protected lenses with dual-seal silicone gaskets.' },
-  { id: 8,  name: 'Compression Run Tights',        cat: 'Apparel',    price: 62,   oldPrice: 75,   emoji: '🩱', badge: 'Sale',        desc: 'Graduated compression fabric for muscle support and faster recovery.' },
-  { id: 9,  name: 'Basketball – Indoor/Outdoor',   cat: 'Basketball', price: 72,   oldPrice: null, emoji: '🏀', badge: null,          desc: 'Composite leather with deep channel design for superior grip and control.' },
-  { id: 10, name: 'Tennis Racket Pro 300g',        cat: 'Racket Sports',price: 98, oldPrice: 120,  emoji: '🎾', badge: 'Best Seller', desc: 'Graphite frame with open string pattern for heavy topspin players.' },
-  { id: 11, name: 'Resistance Band Set (5pc)',     cat: 'Gym & Fitness',price: 32, oldPrice: null, emoji: '💪', badge: null,          desc: 'Five resistance levels from light to ultra-heavy for full-body training.' },
-  { id: 12, name: 'Cycling Helmet Pro',            cat: 'Cycling',    price: 95,   oldPrice: null, emoji: '⛑️', badge: 'New',         desc: 'Aerodynamic shell with 18 vents and MIPS brain protection system.' },
+  { id: 1,  name: 'Pro Elite Running Shoes',       cat: 'Footwear',    price: 14500, oldPrice: 17000, emoji: '👟', badge: 'Best Seller', desc: 'Lightweight carbon-plate running shoes built for speed and endurance.' },
+  { id: 2,  name: 'Jacob Training Gloves',         cat: 'Accessories', price: 5500,  oldPrice: null,  emoji: '🥊', badge: 'New',         desc: 'Premium leather gloves with wrist support for heavy bag and pad work.' },
+  { id: 3,  name: 'Carbon Fibre Badminton Racket', cat: 'Racket Sports',price: 8500,  oldPrice: 11000, emoji: '🏸', badge: 'Sale',        desc: 'Tournament-grade racket with isometric head for a larger sweet spot.' },
+  { id: 4,  name: 'All-Sport Water Bottle 1L',     cat: 'Accessories', price: 2800,  oldPrice: null,  emoji: '💧', badge: null,          desc: 'Insulated stainless steel bottle — keeps drinks cold for 24 hours.' },
+  { id: 5,  name: 'Match Football – Size 5',       cat: 'Football',    price: 6500,  oldPrice: null,  emoji: '⚽', badge: null,          desc: 'FIFA-quality match ball with butyl bladder for consistent bounce.' },
+  { id: 6,  name: 'Weightlifting Barbell 20kg',    cat: 'Gym & Fitness',price: 25000, oldPrice: 28000, emoji: '🏋️', badge: 'Sale',      desc: 'Olympic-specification straight bar with knurled grip zones.' },
+  { id: 7,  name: 'Pro Swim Goggles',              cat: 'Swimming',    price: 4000,  oldPrice: null,  emoji: '🥽', badge: 'New',         desc: 'Anti-fog UV-protected lenses with dual-seal silicone gaskets.' },
+  { id: 8,  name: 'Compression Run Tights',        cat: 'Apparel',     price: 7500,  oldPrice: 9000,  emoji: '🩱', badge: 'Sale',        desc: 'Graduated compression fabric for muscle support and faster recovery.' },
+  { id: 9,  name: 'Basketball – Indoor/Outdoor',   cat: 'Basketball',  price: 8000,  oldPrice: null,  emoji: '🏀', badge: null,          desc: 'Composite leather with deep channel design for superior grip and control.' },
+  { id: 10, name: 'Tennis Racket Pro 300g',        cat: 'Racket Sports',price: 12000, oldPrice: 15000, emoji: '🎾', badge: 'Best Seller', desc: 'Graphite frame with open string pattern for heavy topspin players.' },
+  { id: 11, name: 'Resistance Band Set (5pc)',     cat: 'Gym & Fitness',price: 3500,  oldPrice: null,  emoji: '💪', badge: null,          desc: 'Five resistance levels from light to ultra-heavy for full-body training.' },
+  { id: 12, name: 'Cycling Helmet Pro',            cat: 'Cycling',     price: 9500,  oldPrice: null,  emoji: '⛑️', badge: 'New',         desc: 'Aerodynamic shell with 18 vents and MIPS brain protection system.' },
 ];
 
 // ── Cart State ──
@@ -91,7 +91,7 @@ function buildProductCard(p) {
     ? `<span class="badge ${p.badge === 'Sale' ? 'sale' : ''}">${p.badge}</span>`
     : '';
   const oldPriceHtml = p.oldPrice
-    ? `<span class="old-price">KSh ${p.oldPrice}</span>`
+    ? `<span class="old-price">KSh ${p.oldPrice.toLocaleString()}</span>`
     : '';
   return `
     <div class="product-card">
@@ -105,7 +105,7 @@ function buildProductCard(p) {
         <p class="product-desc">${p.desc}</p>
         <div class="product-footer">
           <div>
-            <span class="product-price">KSh ${p.price}</span>
+            <span class="product-price">KSh ${p.price.toLocaleString()}</span>
             ${oldPriceHtml}
           </div>
           <button class="add-to-cart" onclick="addToCart(${p.id})">Add to Cart</button>
@@ -160,7 +160,7 @@ function initShopFilters() {
 
   if (priceRange) {
     priceRange.addEventListener('input', () => {
-      priceDisplay.textContent = `Up to KSh ${priceRange.value}`;
+      priceDisplay.textContent = `Up to KSh ${parseInt(priceRange.value).toLocaleString()}`;
       renderShop();
     });
   }
@@ -206,19 +206,19 @@ function renderCartPage() {
         </div>
       </div>
       <div>
-        <p class="cart-item-price">KSh ${(item.price * item.qty).toFixed(2)}</p>
+        <p class="cart-item-price">KSh ${(item.price * item.qty).toLocaleString()}</p>
         <button class="remove-btn" onclick="removeFromCart(${item.id})" title="Remove">✕</button>
       </div>
     </div>
   `).join('');
 
   const subtotal = getCartTotal();
-  const shipping = subtotal > 100 ? 0 : 9.99;
+  const shipping = subtotal > 10000 ? 0 : 500;
   const total = subtotal + shipping;
 
-  document.getElementById('subtotal').textContent = `KSh ${subtotal.toFixed(2)}`;
-  document.getElementById('shipping').textContent = shipping === 0 ? 'FREE' : `KSh ${shipping.toFixed(2)}`;
-  document.getElementById('total').textContent = `KSh ${total.toFixed(2)}`;
+  document.getElementById('subtotal').textContent = `KSh ${subtotal.toLocaleString()}`;
+  document.getElementById('shipping').textContent = shipping === 0 ? 'FREE' : `KSh ${shipping.toLocaleString()}`;
+  document.getElementById('total').textContent = `KSh ${total.toLocaleString()}`;
 }
 
 function checkout() {
